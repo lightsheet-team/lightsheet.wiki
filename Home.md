@@ -1,7 +1,11 @@
 ## Welcome to the Lightsheet developer wiki!
-This wiki contains documentation for Lightsheet's API as well as its internal types.
+This wiki contains documentation for Lightsheet's internal structures. 
 
-### API
-
-
-### Internal types
+## Pages
+* Expression parsing
+* Sheet & internal types (Cell, Column and Row (CellGroup)
+* SheetHolder
+* CellStyle & Formatter
+* Events
+* Keys
+* Render (?)
