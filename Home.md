@@ -4,7 +4,7 @@ This wiki contains documentation for Lightsheet's internal structures.
 ## Pages
 * Expression parsing
 * Sheet & internal types (Cell, Column and Row / CellGroup)
-* SheetHolder
+* [SheetHolder](/lightsheet-team/lightsheet/wiki/SheetHolder)
 * CellStyle & Formatter
 * Events
 * Keys
