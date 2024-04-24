@@ -8,4 +8,3 @@ This wiki contains documentation for Lightsheet's internal structures.
 * [CellStyle & Formatter](/lightsheet-team/lightsheet/wiki/CellStyle-&-Formatter)
 * Events
 * Keys
-* Render (?)
