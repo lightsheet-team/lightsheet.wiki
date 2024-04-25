@@ -1,4 +1,4 @@
-`CellStyle` holds information on the CSS applied on a cell, as well as the `Formatter` applied on the cell's contents.\
+`CellStyle` holds information on the CSS applied on a cell, as well as the `Formatter` applied on the cell's contents. A `CellStyle` object can be assigned to a single cell, a column, row or an entire sheet. The style of a specific cell is a combination of combining styling with the following priority: Cell > Column > Row > Sheet.\
 The class implements methods for combinatorial operations (merging and subtracting styles) and can be cloned using the inherited `clone` method.
 
 
