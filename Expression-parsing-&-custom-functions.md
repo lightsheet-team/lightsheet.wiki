@@ -2,7 +2,7 @@ Lightsheet uses [mathjs](https://www.npmjs.com/package/mathjs) for evaluating ce
 
 The Lightsheet API allows for adding custom functions to formula parsing via `Lightsheet.registerFunction(name, function)`. Custom function names are case-insensitive.
 
-Below is an example of registering a custom function that calculates the average value of cells in the provided range. After registering, the function can be invoked by using it in a cell formula, for example `"=average(A1:A3)"`. Note that parameters referring to cells are translated by ExpressionHandler (e.g., `A1` -> `"1"`, `A1:A3` -> `["1", "2", "3"]`)
+Below is an example of registering a custom function that calculates the average value of cells in the provided range. After registering, the function can be invoked by using it in a cell formula, for example `"=average(A1:A3)"`. Note that parameters referring to cells are translated by ExpressionHandler (e.g., `A1` -> `"1"`, `A1:A3` -> `["1", "2", "3"]`).
 ```ts
 LightSheet.registerFunction("average", (_, values: string[]) => {
   let sum = 0;
