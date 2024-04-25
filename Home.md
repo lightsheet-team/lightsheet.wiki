@@ -5,6 +5,6 @@ This wiki contains documentation for Lightsheet's internal structures and exampl
 * [CellStyle & Formatter](/lightsheet-team/lightsheet/wiki/CellStyle-&-Formatter)
 * [Events](/lightsheet-team/lightsheet/wiki/Events)
 * [Expression parsing & custom functions](/lightsheet-team/lightsheet/wiki/Expression-parsing-&-custom-functions)
-* [Sheet & internal types](/lightsheet-team/lightsheet/wiki/Sheet-&-internal-types) (Cell, CellState, Column & Row / CellGroup)
+* [Sheet & internal types](/lightsheet-team/lightsheet/wiki/Sheet-&-internal-types)
 * [SheetHolder](/lightsheet-team/lightsheet/wiki/SheetHolder)
 
