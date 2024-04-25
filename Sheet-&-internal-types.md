@@ -15,4 +15,6 @@ The state of a cell differs from `CellState.OK` when an error is encountered in 
 
 ## Column, Row & CellGroup
 `Column` and `Row` objects inherit the generic `CellGroup` type. This allows for less duplicate code, as internally columns and rows are treated equally.\
-`CellGroup` holds a map of CellKeys in the group (`cellIndex`), indexed by the opposing group's key. For example, if a cell is set at (column A, row A), column A would index the cell's key by row A's key, and row A would index the cell's key by column A's key. Additionally, a map of cell-specific styling `cellFormatting`) is contained in the group with the same indexing principle. Note that even though an entry for one `CellStyle` is created in both the cell's associated column and row `cellFormatting` maps, the entries refer to the same `CellStyle` object in memory.
+`CellGroup` holds a map of CellKeys in the group (`cellIndex`), indexed by the opposing group's key. For example, if a cell is set at (column A, row A), column A would index the cell's key by row A's key, and row A would index the cell's key by column A's key. 
+
+Additionally, a map of cell-specific styling (`cellFormatting`) is contained in the group with the same indexing principle. Note that even though an entry for one `CellStyle` is created in both the cell's associated column and row `cellFormatting` maps, the entries refer to the same `CellStyle` object in memory.
