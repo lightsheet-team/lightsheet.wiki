@@ -1,5 +1,5 @@
 ## Sheet
-`Sheet.ts` implements the engine for managing data in a spreadsheet. `Sheet` holds and manages all information related to a spreadsheet's structure, such as column and row definitions, cell styling and cell data.
+`Sheet.ts` implements the engine for managing data in a spreadsheet. `Sheet` holds all information related to a spreadsheet's structure, such as column and row definitions, cell styling and cell data.
 
 `Sheet` exposes a variety of methods for accessing and manipulating its data, including `setCellAt(column, row, value)` and `getCellInfoAt(column, row)`. The API provides wrappers for these methods, translating data into internal types when necessary. Note that if private methods of `Sheet` are accessed, the guarantees for data integrity described below may be violated if used improperly.
 
