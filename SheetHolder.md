@@ -4,7 +4,7 @@
 `SheetHolder` implements methods for getting a `Sheet` by its `SheetKey` or name, as well as registering new `Sheet` objects.\
 For example, a custom formula function may use `SheetHolder` to access its cell:
 ```ts
-(cellPos: CellReference, value: string) => {
-  const sheet = SheetHolder.getInstance().getSheet(cellPos.sheetKey)!;
-  sheet.setCell(cellPos.column, cellPos.row, "1");
+(cellRef: CellReference, value: string) => {
+  const sheet = SheetHolder.getInstance().getSheet(cellRef.sheetKey)!;
+  sheet.setCell(cellRef.column, cellRef.row, "1");
 }
