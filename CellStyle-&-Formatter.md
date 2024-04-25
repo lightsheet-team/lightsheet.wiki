@@ -2,5 +2,26 @@
 The class implements methods for combinatorial operations (merging and subtracting styles) and can be cloned using the inherited `clone` method.
 
 
-`Formatter` is an abstract class that can be extended to implement a custom formatter. Lightsheet implements the `NumberFormatter` as an example of this.\
-Formatters should also support cloning: any fields in a class extending `Formatter` should have primitive types or also extend `Cloneable`.
+`Formatter` is an abstract class that can be extended to implement a custom formatter. Lightsheet implements the `NumberFormatter` as an example of this, also included below. When implementing a custom formatter, the class must support cloning, i.e., all fields have types that extend `Cloneable` or are primitive.
+
+```ts
+import Formatter from "./formatter.ts";
+
+export default class NumberFormatter extends Formatter {
+  decimalDigits: number;
+
+  constructor(decimalDigits: number) {
+    super();
+    this.decimalDigits = decimalDigits;
+  }
+
+  format(value: string): string | null {
+    if (value === "") return "";
+
+    const formatted = Number(value);
+    if (isNaN(formatted)) return null;
+
+    return formatted.toFixed(this.decimalDigits).toString();
+  }
+}
+```
