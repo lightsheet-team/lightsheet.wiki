@@ -7,4 +7,3 @@ This wiki contains documentation for Lightsheet's internal structures.
 * [SheetHolder](/lightsheet-team/lightsheet/wiki/SheetHolder)
 * [CellStyle & Formatter](/lightsheet-team/lightsheet/wiki/CellStyle-&-Formatter)
 * Events
-* Keys
