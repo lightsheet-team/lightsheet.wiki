@@ -6,4 +6,4 @@ This wiki contains documentation for Lightsheet's internal structures and exampl
 * Sheet & internal types (Cell, Column and Row / CellGroup)
 * [SheetHolder](/lightsheet-team/lightsheet/wiki/SheetHolder)
 * [CellStyle & Formatter](/lightsheet-team/lightsheet/wiki/CellStyle-&-Formatter)
-* Events
+* [Events](/lightsheet-team/lightsheet/wiki/Events)
