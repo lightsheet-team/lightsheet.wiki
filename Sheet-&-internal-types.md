@@ -1,5 +1,5 @@
 ## Sheet
-`Sheet.ts` implements the engine for managing data in a spreadsheet view. `Sheet` and its internal types use heavy indexing to ensure that common spreadsheet operations can be done efficiently. In `Sheet`, rows and columns are indexed by their `position` field in `sheet.columnPositions` / `sheet.rowPositions`. Indexing in column and row objects is also described later in this article.
+`Sheet.ts` implements the engine for managing data in a spreadsheet. `Sheet` and its internal types use heavy indexing to ensure that common spreadsheet operations can be done efficiently. In `Sheet`, rows and columns are indexed by their `position` field in `sheet.columnPositions` / `sheet.rowPositions`. Indexing in column and row objects is also described later in this article.
 
 `Sheet` exposes a variety of methods for accessing and manipulating its data, including `setCellAt(column, row, value)` and `getCellInfoAt(column, row)`. Note that if accessing private methods of `Sheet`, the guarantees described below may be violated if used improperly.
 
